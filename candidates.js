@@ -13,7 +13,7 @@ const CATEGORIAS = [
       { nome: "Assessoria", foto: "sala1.jpeg" },
       { nome: "Controle Interno", foto: "sala2.jpg" },
       { nome: "E-Social", foto: "sala3.jpg" },
-      { nome: "Gebep", foto: "sala4.jpg" },
+      { nome: "Atendimento", foto: "sala4.jpg" },
       { nome: "Gepes", foto: "sala5.jpg" },
       { nome: "CGB", foto: "sala6.jpg" },
     ],
