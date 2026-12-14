@@ -15,7 +15,7 @@ const CATEGORIAS = [
       { nome: "E-Social", foto: "sala3.jpg" },
       { nome: "Gebep", foto: "sala4.jpg" },
       { nome: "Gepes", foto: "sala5.jpg" },
-      { nome: "Sala 6", foto: null },
+      { nome: "CGB", foto: "sala6.jpg" },
     ],
   },
 ];
