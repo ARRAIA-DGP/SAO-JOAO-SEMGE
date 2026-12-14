@@ -10,7 +10,7 @@ const CATEGORIAS = [
     titulo: "Melhor Decoração de Natal",
     emoji: "🎄",
     candidatos: [
-      { nome: "Assessoria", foto: "sala1.jpg" },
+      { nome: "Assessoria", foto: "sala1.jpeg" },
       { nome: "Controle Interno", foto: "sala2.jpg" },
       { nome: "E-Social", foto: "sala3.jpg" },
       { nome: "Sala 4", foto: null },
