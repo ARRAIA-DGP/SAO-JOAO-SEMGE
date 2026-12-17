@@ -18,6 +18,7 @@ const CATEGORIAS = [
       { nome: "CGB", foto: "sala6.jpg" },
       { nome: "GESMS", foto: "sala7.jpg" },
       { nome: "CGF", foto: "sala8.jpg" },
+      { nome: "CDP", foto: "sala9.jpg" },
     ],
   },
 ];
